@@ -1,0 +1,72 @@
+.container {
+  padding: 40rpx 32rpx;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 48rpx;
+}
+
+.title {
+  display: block;
+  font-size: 40rpx;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 12rpx;
+}
+
+.subtitle {
+  font-size: 26rpx;
+  color: #999;
+}
+
+.input-section {
+  margin-bottom: 48rpx;
+}
+
+.paste-area {
+  width: 100%;
+  min-height: 200rpx;
+  padding: 24rpx;
+  background: #fff;
+  border-radius: 12rpx;
+  border: 2rpx solid #e5e5e5;
+  font-size: 28rpx;
+  box-sizing: border-box;
+  margin-bottom: 24rpx;
+}
+
+.parse-btn {
+  width: 100%;
+  height: 88rpx;
+  line-height: 88rpx;
+  background: #ff6b35;
+  color: #fff;
+  font-size: 32rpx;
+  border-radius: 12rpx;
+  font-weight: 600;
+}
+
+.parse-btn[disabled] {
+  background: #ccc;
+}
+
+.tips {
+  background: #fff;
+  border-radius: 12rpx;
+  padding: 24rpx;
+}
+
+.tips-title {
+  display: block;
+  font-size: 28rpx;
+  font-weight: 600;
+  margin-bottom: 12rpx;
+}
+
+.tips-item {
+  display: block;
+  font-size: 26rpx;
+  color: #666;
+  line-height: 44rpx;
+}

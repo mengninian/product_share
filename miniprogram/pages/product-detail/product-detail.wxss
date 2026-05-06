@@ -1,0 +1,47 @@
+.container {
+  padding: 32rpx;
+}
+
+.loading {
+  text-align: center;
+  padding: 120rpx 0;
+  color: #999;
+  font-size: 28rpx;
+}
+
+.product-card {
+  background: #fff;
+  border-radius: 12rpx;
+  padding: 32rpx;
+}
+
+.product-name {
+  font-size: 36rpx;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 16rpx;
+}
+
+.product-price {
+  font-size: 48rpx;
+  font-weight: 700;
+  color: #ff6b35;
+  margin-bottom: 16rpx;
+}
+
+.product-id {
+  font-size: 24rpx;
+  color: #ccc;
+}
+
+.empty {
+  text-align: center;
+  padding: 120rpx 0;
+}
+
+.empty-text {
+  display: block;
+  font-size: 28rpx;
+  color: #999;
+  margin-bottom: 32rpx;
+}

@@ -1,0 +1,20 @@
+<view class="container">
+  <block wx:if="{{loading}}">
+    <view class="loading">加载中...</view>
+  </block>
+
+  <block wx:elif="{{product}}">
+    <view class="product-card">
+      <view class="product-name">{{product.name}}</view>
+      <view class="product-price">¥{{product.price}}</view>
+      <view class="product-id">商品ID：{{product.id}}</view>
+    </view>
+  </block>
+
+  <block wx:else>
+    <view class="empty">
+      <text class="empty-text">商品信息加载失败</text>
+      <button class="back-btn" bindtap="goBack">返回首页</button>
+    </view>
+  </block>
+</view>

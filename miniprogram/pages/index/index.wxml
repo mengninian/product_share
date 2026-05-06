@@ -1,0 +1,26 @@
+<view class="container">
+  <view class="header">
+    <text class="title">好物分享</text>
+    <text class="subtitle">粘贴微信分享文案，快速查看商品详情</text>
+  </view>
+
+  <view class="input-section">
+    <textarea
+      class="paste-area"
+      value="{{shareInput}}"
+      placeholder="请粘贴分享文案到此处..."
+      bindinput="onInputChange"
+      auto-height
+    />
+    <button class="parse-btn" bindtap="onPasteAndParse" loading="{{loading}}">
+      识别并打开
+    </button>
+  </view>
+
+  <view class="tips">
+    <text class="tips-title">使用说明：</text>
+    <text class="tips-item">1. 在微信中复制好友分享的商品文案</text>
+    <text class="tips-item">2. 将文案粘贴到上方输入框</text>
+    <text class="tips-item">3. 点击「识别并打开」查看商品详情</text>
+  </view>
+</view>
